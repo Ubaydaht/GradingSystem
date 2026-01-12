@@ -5,23 +5,74 @@
     <title>Document</title>
 </head>
 <style>
+    *{
+        overflow: hidden;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
     .hero{
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
         min-height: 100vh;
+        background-image: url(images/school.jpg);
+       background-size: cover;
+       background-position: center;
+       background-repeat: no-repeat;
+      
+    }
+    a{
+        text-decoration: none;
+        color: black;
+        text-align: center;
+        font-weight: bold;
+    }
+    a:hover{
+        color: white;
+    }
+   button{
+        width: 100px;
+        height: 40px;
+        border: none;
+        border-radius: 15px;
+   }
+   button:hover{
+        background-color: black;
+   }
+    h1{
+        font-size: 70px;
+        padding: 20px;
+    }
+    p{
+        font-size: 20px;
+        padding: 10px;
+        font-style: italic;
+    }
+    .btn{
+        display: flex;
+        gap: 10px;
+        margin-top: 20px;
     }
 </style>
 <body>
     <div class="hero">
         <h1>Grading System Calculator</h1>
         <p>...supports Nigerian Secondary school, polytechnics and University. </p>
-        <div>
-            <button>Secondary</button>
-            <button>Polytechnics</button>
-            <button>University(4.0 scale)</button>
-            <button>University(5.0 scale)</button>
+        <div class="btn">
+            <button>
+            <a href="secondary.html">Secondary</a> 
+            </button>
+           <button>
+            <a href="polytechnics.html">Polytechnics</a>
+           </button>
+           <button style="width: 150px;">
+            <a href="university4.html">University(4.0 scale)</a>
+           </button>
+            <button style="width: 150px;">
+                <a href="university5.html">University(5.0 scale)</a>
+            </button>
         </div>
     </div>
 
